@@ -20,6 +20,8 @@ Intruder: Steals files
 Interrogater: Goes through a list of commands, saves the results to a text file.
 Liberator: (BETA: MIGHT NOT WORK) Allows Remote Desktop and opens a port for it (3389)
 
+Extractor: Extracts the stolen files to a folder
+
 # What is HSnatch?
 HSnatch is a vbs file that hides the stealing process and makes the tool run in the background. You can run multiple Snatchers at the time with this (make sure to use maximum 2-3 snatchers at the time or it will break)
 
