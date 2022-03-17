@@ -30,7 +30,7 @@ Intruder: Steals files
 
 Interrogater: Goes through a list of commands, saves the results to a text file.
 
-Liberator: (BETA: MIGHT NOT WORK) Allows Remote Desktop and opens a port for it (3389)
+Liberator: (UNTESTED: MIGHT NOT WORK) Allows Remote Desktop and opens a port for it (3389)
 
 Extractor: Extracts the stolen files to a folder
 
