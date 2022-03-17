@@ -39,7 +39,7 @@ HSnatch is a vbs file that hides the stealing process and makes the tool run in 
 
 How do you know when its finished if its hidden? it will play a windows sound effect when finished
 
-### Use of code
+## Use of code
 You can modify and repost the code as long as you mention me as the original creator, for crediting use my twitter username (wich is @trashftp59, go follow it)  
 
 
