@@ -17,7 +17,9 @@ Files, Device Information, IP adresses (both local and external), Networking stu
 Currently, there are 3 avalaible snatchers: Intruder, Interrogater and Liberator. (+Extractor wich is not for stealing data)
 
 Intruder: Steals files
+
 Interrogater: Goes through a list of commands, saves the results to a text file.
+
 Liberator: (BETA: MIGHT NOT WORK) Allows Remote Desktop and opens a port for it (3389)
 
 Extractor: Extracts the stolen files to a folder
