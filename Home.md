@@ -11,12 +11,7 @@ Copy the files to a USB stick, plug it into a computer and start the tool, a bat
 # What data can it steal? 
 Heres a list of the things it can steal:
 
--Files
--Device Information
--IP adresses (both local and external)
--Networking stuff
--WI-FI Passwords
--Information about the victim. (browser history etc.)
+Files, Device Information, IP adresses (both local and external), Networking stuff, WI-FI Passwords, Information about the victim. (browser history etc.)
 
 # Snatchers 
 Currently, there are 3 avalaible snatchers: Intruder, Interrogater and Liberator. (+Extractor wich is not for stealing data)
