@@ -11,7 +11,17 @@ Copy the files to a USB stick, plug it into a computer and start the tool, a bat
 # What data can it steal? 
 Heres a list of the things it can steal:
 
-Files, Device Information, IP adresses (both local and external), Networking stuff, WI-FI Passwords, Information about the victim. (browser history etc.)
+Files
+
+Device Information
+
+IP adresses (both local and external), 
+
+Networking stuff 
+
+WI-FI Passwords 
+
+Information about the victim. (browser history etc.)
 
 # Snatchers 
 Currently, there are 3 avalaible snatchers: Intruder, Interrogater and Liberator. (+Extractor wich is not for stealing data)
@@ -28,4 +38,6 @@ Extractor: Extracts the stolen files to a folder
 HSnatch is a vbs file that hides the stealing process and makes the tool run in the background. You can run multiple Snatchers at the time with this (make sure to use maximum 2-3 snatchers at the time or it will break)
 
 How do you know when its finished if its hidden? it will play a windows sound effect if finished
+
+
 
