@@ -36,7 +36,8 @@ Extractor: Extracts the stolen files to a folder
 
 # What is HSnatch?
 HSnatch is a vbs file that hides the stealing process and makes the tool run in the background. You can run multiple Snatchers at the same time with this (make sure to use maximum 2-3 snatchers at the time or it will break)
-How do you know when its finished if its hidden? it will play a windows sound effect if finished
+
+How do you know when its finished if its hidden? it will play a windows sound effect when finished
 
 
 
