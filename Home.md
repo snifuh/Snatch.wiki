@@ -24,13 +24,11 @@ WI-FI Passwords
 Information about the victim. (browser history etc.)
 
 # Snatchers 
-Currently, there are 3 avalaible snatchers: Intruder, Interrogater and Liberator. (+Extractor wich is not for stealing data)
+Currently, there are 2 avalaible snatchers: Intruder and Interrogater (+Extractor wich is not for stealing data)
 
 Intruder: Steals files
 
 Interrogater: Goes through a list of commands, saves the results to a text file.
-
-Liberator: (UNTESTED: MIGHT NOT WORK) Allows Remote Desktop and opens a port for it (3389)
 
 Extractor: Extracts the stolen files to a folder
 
