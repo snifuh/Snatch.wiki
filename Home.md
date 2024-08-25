@@ -10,5 +10,6 @@ Copy the files to a USB stick, plug it into a computer and start the tool, a bat
 
 ## Use of code
 You can modify and repost the code as long as you mention me as the original creator!
+The code was written by me, chatgpt or any other AI was not used in this!
 
 
